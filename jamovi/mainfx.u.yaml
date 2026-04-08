@@ -1,0 +1,525 @@
+title: Rédaction APA - effets principaux
+name: mainfx
+jus: '3.0'
+stage: 0
+compilerMode: tame
+
+children:
+  - type: LayoutBox
+    name: subtypeBox
+    margin: large
+    children:
+      - type: ComboBox
+        name: subtype
+        label: Type de modèle
+
+  - type: LayoutBox
+    name: mixedBox
+    margin: large
+    children:
+      - type: TextBox
+        name: mOutcome
+        label: Variable dépendante
+        format: string
+        width: largest
+      - type: TextBox
+        name: mCatPred
+        label: Prédicteur catégoriel
+        format: string
+        width: largest
+      - type: TextBox
+        name: mContPred
+        label: Prédicteur continu
+        format: string
+        width: largest
+
+      - type: Label
+        label: "Effet du prédicteur catégoriel"
+      - type: TextBox
+        name: mGroup1
+        label: Nom groupe 1
+        format: string
+        width: largest
+      - type: TextBox
+        name: mGroup2
+        label: Nom groupe 2
+        format: string
+        width: largest
+      - type: TextBox
+        name: mM1
+        label: M groupe 1
+        format: number
+        width: largest
+      - type: TextBox
+        name: mSD1
+        label: ET groupe 1
+        format: number
+        width: largest
+      - type: TextBox
+        name: mM2
+        label: M groupe 2
+        format: number
+        width: largest
+      - type: TextBox
+        name: mSD2
+        label: ET groupe 2
+        format: number
+        width: largest
+      - type: TextBox
+        name: mCatT
+        label: t
+        format: number
+        width: largest
+      - type: TextBox
+        name: mCatDf
+        label: ddl erreur
+        format: number
+        width: largest
+      - type: TextBox
+        name: mCatP
+        label: p (texte)
+        format: string
+        width: largest
+      - type: ComboBox
+        name: mCatPreMethod
+        label: Méthode PRE
+      - type: LayoutBox
+        name: mCatPreAutoBox
+        margin: normal
+        children:
+          - type: TextBox
+            name: mCatF
+            label: F
+            format: number
+            width: largest
+          - type: TextBox
+            name: mCatN
+            label: N
+            format: number
+            width: largest
+          - type: TextBox
+            name: mCatPA
+            label: PA
+            format: number
+            width: largest
+            suffix: "modèle augmenté"
+          - type: TextBox
+            name: mCatPC
+            label: PC
+            format: number
+            width: largest
+            suffix: "modèle contraint"
+      - type: LayoutBox
+        name: mCatPreManualBox
+        margin: normal
+        children:
+          - type: TextBox
+            name: mCatPreManual
+            label: PRE
+            format: number
+            width: largest
+
+      - type: Label
+        label: "Effet du prédicteur continu"
+      - type: TextBox
+        name: mB
+        label: b
+        format: number
+        width: largest
+      - type: TextBox
+        name: mContT
+        label: t
+        format: number
+        width: largest
+      - type: TextBox
+        name: mContDf
+        label: ddl erreur
+        format: number
+        width: largest
+      - type: TextBox
+        name: mContP
+        label: p (texte)
+        format: string
+        width: largest
+      - type: ComboBox
+        name: mContPreMethod
+        label: Méthode PRE
+      - type: LayoutBox
+        name: mContPreAutoBox
+        margin: normal
+        children:
+          - type: TextBox
+            name: mContF
+            label: F
+            format: number
+            width: largest
+          - type: TextBox
+            name: mContN
+            label: N
+            format: number
+            width: largest
+          - type: TextBox
+            name: mContPA
+            label: PA
+            format: number
+            width: largest
+            suffix: "modèle augmenté"
+          - type: TextBox
+            name: mContPC
+            label: PC
+            format: number
+            width: largest
+            suffix: "modèle contraint"
+      - type: LayoutBox
+        name: mContPreManualBox
+        margin: normal
+        children:
+          - type: TextBox
+            name: mContPreManual
+            label: PRE
+            format: number
+            width: largest
+
+  - type: LayoutBox
+    name: twoContBox
+    margin: large
+    children:
+      - type: TextBox
+        name: tcOutcome
+        label: Variable dépendante
+        format: string
+        width: largest
+      - type: TextBox
+        name: tcPred1
+        label: Prédicteur 1
+        format: string
+        width: largest
+      - type: TextBox
+        name: tcPred2
+        label: Prédicteur 2
+        format: string
+        width: largest
+
+      - type: Label
+        label: "Effet du prédicteur 1"
+      - type: TextBox
+        name: tcB1
+        label: b
+        format: number
+        width: largest
+      - type: TextBox
+        name: tcT1
+        label: t
+        format: number
+        width: largest
+      - type: TextBox
+        name: tcDf1
+        label: ddl erreur
+        format: number
+        width: largest
+      - type: TextBox
+        name: tcP1
+        label: p (texte)
+        format: string
+        width: largest
+      - type: ComboBox
+        name: tcPreMethod1
+        label: Méthode PRE
+      - type: LayoutBox
+        name: tcPreAutoBox1
+        margin: normal
+        children:
+          - type: TextBox
+            name: tcF1
+            label: F
+            format: number
+            width: largest
+          - type: TextBox
+            name: tcN1
+            label: N
+            format: number
+            width: largest
+          - type: TextBox
+            name: tcPA1
+            label: PA
+            format: number
+            width: largest
+            suffix: "modèle augmenté"
+          - type: TextBox
+            name: tcPC1
+            label: PC
+            format: number
+            width: largest
+            suffix: "modèle contraint"
+      - type: LayoutBox
+        name: tcPreManualBox1
+        margin: normal
+        children:
+          - type: TextBox
+            name: tcPreManual1
+            label: PRE
+            format: number
+            width: largest
+
+      - type: Label
+        label: "Effet du prédicteur 2"
+      - type: TextBox
+        name: tcB2
+        label: b
+        format: number
+        width: largest
+      - type: TextBox
+        name: tcT2
+        label: t
+        format: number
+        width: largest
+      - type: TextBox
+        name: tcDf2
+        label: ddl erreur
+        format: number
+        width: largest
+      - type: TextBox
+        name: tcP2
+        label: p (texte)
+        format: string
+        width: largest
+      - type: ComboBox
+        name: tcPreMethod2
+        label: Méthode PRE
+      - type: LayoutBox
+        name: tcPreAutoBox2
+        margin: normal
+        children:
+          - type: TextBox
+            name: tcF2
+            label: F
+            format: number
+            width: largest
+          - type: TextBox
+            name: tcN2
+            label: N
+            format: number
+            width: largest
+          - type: TextBox
+            name: tcPA2
+            label: PA
+            format: number
+            width: largest
+            suffix: "modèle augmenté"
+          - type: TextBox
+            name: tcPC2
+            label: PC
+            format: number
+            width: largest
+            suffix: "modèle contraint"
+      - type: LayoutBox
+        name: tcPreManualBox2
+        margin: normal
+        children:
+          - type: TextBox
+            name: tcPreManual2
+            label: PRE
+            format: number
+            width: largest
+
+  - type: LayoutBox
+    name: twoCatBox
+    margin: large
+    children:
+      - type: TextBox
+        name: ccOutcome
+        label: Variable dépendante
+        format: string
+        width: largest
+      - type: TextBox
+        name: ccFactorA
+        label: Facteur A
+        format: string
+        width: largest
+      - type: TextBox
+        name: ccFactorB
+        label: Facteur B
+        format: string
+        width: largest
+
+      - type: Label
+        label: "Effet principal du facteur A"
+      - type: TextBox
+        name: ccLevelA1
+        label: Niveau A1
+        format: string
+        width: largest
+      - type: TextBox
+        name: ccMeanA1
+        label: M A1
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccSDA1
+        label: ET A1
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccLevelA2
+        label: Niveau A2
+        format: string
+        width: largest
+      - type: TextBox
+        name: ccMeanA2
+        label: M A2
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccSDA2
+        label: ET A2
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccFA
+        label: F A
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccDf1A
+        label: ddl1 A
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccDf2A
+        label: ddl2 A
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccPA
+        label: p A (texte)
+        format: string
+        width: largest
+      - type: ComboBox
+        name: ccPreMethodA
+        label: Méthode PRE A
+      - type: LayoutBox
+        name: ccPreAutoBoxA
+        margin: normal
+        children:
+          - type: TextBox
+            name: ccFApre
+            label: F
+            format: number
+            width: largest
+          - type: TextBox
+            name: ccNA
+            label: N
+            format: number
+            width: largest
+          - type: TextBox
+            name: ccPAA
+            label: PA
+            format: number
+            width: largest
+            suffix: "modèle augmenté"
+          - type: TextBox
+            name: ccPCA
+            label: PC
+            format: number
+            width: largest
+            suffix: "modèle contraint"
+      - type: LayoutBox
+        name: ccPreManualBoxA
+        margin: normal
+        children:
+          - type: TextBox
+            name: ccPreManualA
+            label: PRE A
+            format: number
+            width: largest
+
+      - type: Label
+        label: "Effet principal du facteur B"
+      - type: TextBox
+        name: ccLevelB1
+        label: Niveau B1
+        format: string
+        width: largest
+      - type: TextBox
+        name: ccMeanB1
+        label: M B1
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccSDB1
+        label: ET B1
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccLevelB2
+        label: Niveau B2
+        format: string
+        width: largest
+      - type: TextBox
+        name: ccMeanB2
+        label: M B2
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccSDB2
+        label: ET B2
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccFB
+        label: F B
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccDf1B
+        label: ddl1 B
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccDf2B
+        label: ddl2 B
+        format: number
+        width: largest
+      - type: TextBox
+        name: ccPB
+        label: p B (texte)
+        format: string
+        width: largest
+      - type: ComboBox
+        name: ccPreMethodB
+        label: Méthode PRE B
+      - type: LayoutBox
+        name: ccPreAutoBoxB
+        margin: normal
+        children:
+          - type: TextBox
+            name: ccFBpre
+            label: F
+            format: number
+            width: largest
+          - type: TextBox
+            name: ccNB
+            label: N
+            format: number
+            width: largest
+          - type: TextBox
+            name: ccPAB
+            label: PA
+            format: number
+            width: largest
+            suffix: "modèle augmenté"
+          - type: TextBox
+            name: ccPCB
+            label: PC
+            format: number
+            width: largest
+            suffix: "modèle contraint"
+      - type: LayoutBox
+        name: ccPreManualBoxB
+        margin: normal
+        children:
+          - type: TextBox
+            name: ccPreManualB
+            label: PRE B
+            format: number
+            width: largest

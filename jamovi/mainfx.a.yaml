@@ -1,0 +1,482 @@
+---
+name:  mainfx
+title: Rédaction APA - effets principaux
+menuGroup: APATools
+version: '1.0.0'
+jas: '1.2'
+
+options:
+    - name: data
+      type: Data
+
+    - name: subtype
+      title: Type de modèle
+      type: List
+      options:
+        - title: 1 catégorielle + 1 continue
+          name:  mixed
+        - title: 2 continues
+          name:  twoContinuous
+        - title: 2 catégorielles
+          name:  twoCategorical
+      default: mixed
+
+    - name: mOutcome
+      title: Variable dépendante
+      type: String
+      default: "la performance"
+
+    - name: mCatPred
+      title: Prédicteur catégoriel
+      type: String
+      default: "le sexe"
+
+    - name: mContPred
+      title: Prédicteur continu
+      type: String
+      default: "la taille"
+
+    - name: mGroup1
+      title: Nom groupe 1
+      type: String
+      default: "Femmes"
+
+    - name: mGroup2
+      title: Nom groupe 2
+      type: String
+      default: "Hommes"
+
+    - name: mM1
+      title: M groupe 1
+      type: Number
+      default: 0
+
+    - name: mSD1
+      title: ET groupe 1
+      type: Number
+      default: 0
+
+    - name: mM2
+      title: M groupe 2
+      type: Number
+      default: 0
+
+    - name: mSD2
+      title: ET groupe 2
+      type: Number
+      default: 0
+
+    - name: mCatT
+      title: t catégoriel
+      type: Number
+      default: 0
+
+    - name: mCatDf
+      title: ddl erreur catégoriel
+      type: Number
+      default: 0
+
+    - name: mCatP
+      title: p catégoriel
+      type: String
+      default: ""
+
+    - name: mCatPreMethod
+      title: Méthode PRE catégoriel
+      type: List
+      options:
+        - title: Auto via F, N, PA, PC
+          name:  auto
+        - title: PRE manuel
+          name:  manual
+      default: auto
+
+    - name: mCatPreManual
+      title: PRE catégoriel
+      type: Number
+      default: 0
+
+    - name: mCatF
+      title: F catégoriel
+      type: Number
+      default: 0
+
+    - name: mCatN
+      title: N catégoriel
+      type: Integer
+      default: 0
+
+    - name: mCatPA
+      title: PA catégoriel
+      type: Integer
+      default: 0
+
+    - name: mCatPC
+      title: PC catégoriel
+      type: Integer
+      default: 0
+
+    - name: mB
+      title: b continu
+      type: Number
+      default: 0
+
+    - name: mContT
+      title: t continu
+      type: Number
+      default: 0
+
+    - name: mContDf
+      title: ddl erreur continu
+      type: Number
+      default: 0
+
+    - name: mContP
+      title: p continu
+      type: String
+      default: ""
+
+    - name: mContPreMethod
+      title: Méthode PRE continu
+      type: List
+      options:
+        - title: Auto via F, N, PA, PC
+          name:  auto
+        - title: PRE manuel
+          name:  manual
+      default: auto
+
+    - name: mContPreManual
+      title: PRE continu
+      type: Number
+      default: 0
+
+    - name: mContF
+      title: F continu
+      type: Number
+      default: 0
+
+    - name: mContN
+      title: N continu
+      type: Integer
+      default: 0
+
+    - name: mContPA
+      title: PA continu
+      type: Integer
+      default: 0
+
+    - name: mContPC
+      title: PC continu
+      type: Integer
+      default: 0
+
+    - name: tcOutcome
+      title: Variable dépendante
+      type: String
+      default: "la performance"
+
+    - name: tcPred1
+      title: Prédicteur 1
+      type: String
+      default: "X1"
+
+    - name: tcPred2
+      title: Prédicteur 2
+      type: String
+      default: "X2"
+
+    - name: tcB1
+      title: b 1
+      type: Number
+      default: 0
+
+    - name: tcT1
+      title: t 1
+      type: Number
+      default: 0
+
+    - name: tcDf1
+      title: ddl erreur 1
+      type: Number
+      default: 0
+
+    - name: tcP1
+      title: p 1
+      type: String
+      default: ""
+
+    - name: tcPreMethod1
+      title: Méthode PRE 1
+      type: List
+      options:
+        - title: Auto via F, N, PA, PC
+          name:  auto
+        - title: PRE manuel
+          name:  manual
+      default: auto
+
+    - name: tcPreManual1
+      title: PRE 1
+      type: Number
+      default: 0
+
+    - name: tcF1
+      title: F 1
+      type: Number
+      default: 0
+
+    - name: tcN1
+      title: N 1
+      type: Integer
+      default: 0
+
+    - name: tcPA1
+      title: PA 1
+      type: Integer
+      default: 0
+
+    - name: tcPC1
+      title: PC 1
+      type: Integer
+      default: 0
+
+    - name: tcB2
+      title: b 2
+      type: Number
+      default: 0
+
+    - name: tcT2
+      title: t 2
+      type: Number
+      default: 0
+
+    - name: tcDf2
+      title: ddl erreur 2
+      type: Number
+      default: 0
+
+    - name: tcP2
+      title: p 2
+      type: String
+      default: ""
+
+    - name: tcPreMethod2
+      title: Méthode PRE 2
+      type: List
+      options:
+        - title: Auto via F, N, PA, PC
+          name:  auto
+        - title: PRE manuel
+          name:  manual
+      default: auto
+
+    - name: tcPreManual2
+      title: PRE 2
+      type: Number
+      default: 0
+
+    - name: tcF2
+      title: F 2
+      type: Number
+      default: 0
+
+    - name: tcN2
+      title: N 2
+      type: Integer
+      default: 0
+
+    - name: tcPA2
+      title: PA 2
+      type: Integer
+      default: 0
+
+    - name: tcPC2
+      title: PC 2
+      type: Integer
+      default: 0
+
+    - name: ccOutcome
+      title: Variable dépendante
+      type: String
+      default: "la variable dépendante"
+
+    - name: ccFactorA
+      title: Facteur A
+      type: String
+      default: "Facteur A"
+
+    - name: ccLevelA1
+      title: Niveau A1
+      type: String
+      default: "A1"
+
+    - name: ccLevelA2
+      title: Niveau A2
+      type: String
+      default: "A2"
+
+    - name: ccMeanA1
+      title: M A1
+      type: Number
+      default: 0
+
+    - name: ccSDA1
+      title: ET A1
+      type: Number
+      default: 0
+
+    - name: ccMeanA2
+      title: M A2
+      type: Number
+      default: 0
+
+    - name: ccSDA2
+      title: ET A2
+      type: Number
+      default: 0
+
+    - name: ccFA
+      title: F A
+      type: Number
+      default: 0
+
+    - name: ccDf1A
+      title: ddl1 A
+      type: Number
+      default: 0
+
+    - name: ccDf2A
+      title: ddl2 A
+      type: Number
+      default: 0
+
+    - name: ccPA
+      title: p A
+      type: String
+      default: ""
+
+    - name: ccPreMethodA
+      title: Méthode PRE A
+      type: List
+      options:
+        - title: Auto via F, N, PA, PC
+          name:  auto
+        - title: PRE manuel
+          name:  manual
+      default: auto
+
+    - name: ccPreManualA
+      title: PRE A
+      type: Number
+      default: 0
+
+    - name: ccFApre
+      title: F PRE A
+      type: Number
+      default: 0
+
+    - name: ccNA
+      title: N PRE A
+      type: Integer
+      default: 0
+
+    - name: ccPAA
+      title: PA PRE A
+      type: Integer
+      default: 0
+
+    - name: ccPCA
+      title: PC PRE A
+      type: Integer
+      default: 0
+
+    - name: ccFactorB
+      title: Facteur B
+      type: String
+      default: "Facteur B"
+
+    - name: ccLevelB1
+      title: Niveau B1
+      type: String
+      default: "B1"
+
+    - name: ccLevelB2
+      title: Niveau B2
+      type: String
+      default: "B2"
+
+    - name: ccMeanB1
+      title: M B1
+      type: Number
+      default: 0
+
+    - name: ccSDB1
+      title: ET B1
+      type: Number
+      default: 0
+
+    - name: ccMeanB2
+      title: M B2
+      type: Number
+      default: 0
+
+    - name: ccSDB2
+      title: ET B2
+      type: Number
+      default: 0
+
+    - name: ccFB
+      title: F B
+      type: Number
+      default: 0
+
+    - name: ccDf1B
+      title: ddl1 B
+      type: Number
+      default: 0
+
+    - name: ccDf2B
+      title: ddl2 B
+      type: Number
+      default: 0
+
+    - name: ccPB
+      title: p B
+      type: String
+      default: ""
+
+    - name: ccPreMethodB
+      title: Méthode PRE B
+      type: List
+      options:
+        - title: Auto via F, N, PA, PC
+          name:  auto
+        - title: PRE manuel
+          name:  manual
+      default: auto
+
+    - name: ccPreManualB
+      title: PRE B
+      type: Number
+      default: 0
+
+    - name: ccFBpre
+      title: F PRE B
+      type: Number
+      default: 0
+
+    - name: ccNB
+      title: N PRE B
+      type: Integer
+      default: 0
+
+    - name: ccPAB
+      title: PA PRE B
+      type: Integer
+      default: 0
+
+    - name: ccPCB
+      title: PC PRE B
+      type: Integer
+      default: 0

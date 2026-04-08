@@ -1,0 +1,14 @@
+---
+name:  interfx
+title: Rédaction APA - interaction
+jrs:   '1.1'
+
+items:
+    - name:  sentence
+      title: Phrase APA
+      type:  Preformatted
+
+    - name:  extras
+      title: Compléments
+      type:  Preformatted
+...

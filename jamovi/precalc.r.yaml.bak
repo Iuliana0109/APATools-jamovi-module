@@ -1,0 +1,11 @@
+---
+name:  precalc
+title: PRE Calculator
+jrs:   '1.1'
+
+items:
+    - name:  text
+      title: PRE Calculator
+      type:  Preformatted
+
+...

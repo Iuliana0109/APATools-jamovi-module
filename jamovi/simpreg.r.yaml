@@ -1,0 +1,14 @@
+---
+name:  simpreg
+title: Rédaction APA - régression simple
+jrs:   '1.1'
+
+items:
+    - name:  sentence
+      title: Phrase APA
+      type:  Preformatted
+
+    - name:  preInfo
+      title: PRE
+      type:  Preformatted
+...

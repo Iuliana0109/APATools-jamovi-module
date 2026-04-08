@@ -1,0 +1,14 @@
+---
+name:  mainfx
+title: Rédaction APA - effets principaux
+jrs:   '1.1'
+
+items:
+    - name:  sentence
+      title: Phrase APA
+      type:  Preformatted
+
+    - name:  preSummary
+      title: PRE
+      type:  Preformatted
+...

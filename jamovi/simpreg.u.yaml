@@ -1,0 +1,152 @@
+title: Rédaction APA - régression simple
+name: simpreg
+jus: '3.0'
+stage: 0
+compilerMode: tame
+
+children:
+  - type: LayoutBox
+    name: typeBox
+    margin: large
+    children:
+      - type: ComboBox
+        name: predType
+        label: Type de prédicteur
+
+  - type: LayoutBox
+    name: commonBox
+    margin: large
+    children:
+      - type: TextBox
+        name: predictor
+        label: Prédicteur / VI
+        format: string
+        width: largest
+      - type: TextBox
+        name: outcome
+        label: Variable dépendante
+        format: string
+        width: largest
+      - type: TextBox
+        name: p
+        label: p (texte)
+        format: string
+        width: largest
+
+  - type: LayoutBox
+    name: catBox
+    margin: large
+    children:
+      - type: Label
+        label: "Variable catégorielle avec exactement 2 groupes."
+      - type: TextBox
+        name: group1
+        label: Nom groupe 1
+        format: string
+        width: largest
+      - type: TextBox
+        name: group2
+        label: Nom groupe 2
+        format: string
+        width: largest
+      - type: TextBox
+        name: m1
+        label: M groupe 1
+        format: number
+        width: largest
+      - type: TextBox
+        name: sd1
+        label: ET groupe 1
+        format: number
+        width: largest
+      - type: TextBox
+        name: m2
+        label: M groupe 2
+        format: number
+        width: largest
+      - type: TextBox
+        name: sd2
+        label: ET groupe 2
+        format: number
+        width: largest
+      - type: TextBox
+        name: tCat
+        label: t
+        format: number
+        width: largest
+      - type: TextBox
+        name: dfCat
+        label: ddl erreur
+        format: number
+        width: largest
+
+  - type: LayoutBox
+    name: contBox
+    margin: large
+    children:
+      - type: Label
+        label: "Variable continue."
+      - type: TextBox
+        name: b
+        label: b
+        format: number
+        width: largest
+      - type: TextBox
+        name: tCont
+        label: t
+        format: number
+        width: largest
+      - type: TextBox
+        name: dfCont
+        label: ddl erreur
+        format: number
+        width: largest
+
+  - type: LayoutBox
+    name: preModeBox
+    margin: large
+    children:
+      - type: ComboBox
+        name: preMethod
+        label: Méthode PRE
+
+  - type: LayoutBox
+    name: preAutoBox
+    margin: large
+    children:
+      - type: Label
+        label: "PRE pour cet effet"
+      - type: TextBox
+        name: f
+        label: F
+        format: number
+        width: largest
+      - type: TextBox
+        name: 'n'
+        label: N
+        format: number
+        width: largest
+      - type: TextBox
+        name: pa
+        label: PA
+        format: number
+        width: largest
+        suffix: "modèle augmenté"
+      - type: TextBox
+        name: pc
+        label: PC
+        format: number
+        width: largest
+        suffix: "modèle contraint"
+
+  - type: LayoutBox
+    name: preManualBox
+    margin: large
+    children:
+      - type: Label
+        label: "PRE pour cet effet"
+      - type: TextBox
+        name: preManual
+        label: PRE
+        format: number
+        width: largest

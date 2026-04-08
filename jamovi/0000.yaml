@@ -1,0 +1,43 @@
+---
+title: APATools
+name: APATools
+version: 1.0.0
+jms: '1.0'
+authors:
+  - Iuliana Stetenco
+maintainer: Iuliana Stetenco sendmailtoiuliana@gmail.com
+date: '2026-04-07'
+type: R
+description: >-
+  APATools is a jamovi module for writing APA-style statistical results in
+  French. It includes a PRE calculator, APA text generation for simple
+  regression, main effects, and interaction effects.
+analyses:
+  - title: PRE Calculator
+    name: precalc
+    ns: APATools
+    category: analyses
+    menuGroup: APATools
+    menuTitle: PRE Calculator
+  - title: Rédaction APA - régression simple
+    name: simpreg
+    ns: APATools
+    category: analyses
+    menuGroup: APATools
+    menuTitle: Rédaction APA - régression simple
+  - title: Rédaction APA - effets principaux
+    name: mainfx
+    ns: APATools
+    category: analyses
+    menuGroup: APATools
+    menuTitle: Rédaction APA - effets principaux
+  - title: Rédaction APA - interaction
+    name: interfx
+    ns: APATools
+    category: analyses
+    menuGroup: APATools
+    menuTitle: Rédaction APA - interaction
+usesNative: true
+minApp: 1.0.8
+
+...

@@ -1,0 +1,66 @@
+title: PRE Calculator
+name: precalc
+jus: '3.0'
+stage: 0
+compilerMode: tame
+
+children:
+  - type: LayoutBox
+    name: methodBox
+    margin: large
+    children:
+      - type: ComboBox
+        name: method
+        label: Calculation method
+
+  - type: LayoutBox
+    name: autoBox
+    margin: large
+    children:
+      - type: Label
+        label: "Auto method: use F, N, PA, and PC."
+      - type: TextBox
+        name: f
+        label: F
+        format: number
+      - type: TextBox
+        name: 'n'
+        label: N
+        format: number
+      - type: TextBox
+        name: pa
+        label: PA
+        format: number
+        suffix: "augmented model; should be > PC"
+      - type: TextBox
+        name: pc
+        label: PC
+        format: number
+        suffix: "constrained model; should be < PA"
+
+  - type: LayoutBox
+    name: sceBox
+    margin: large
+    children:
+      - type: Label
+        label: "SCE method: use SCEc and SCEa."
+      - type: TextBox
+        name: scec
+        label: SCEc
+        format: number
+      - type: TextBox
+        name: scea
+        label: SCEa
+        format: number
+
+  - type: LayoutBox
+    name: manualBox
+    margin: large
+    children:
+      - type: Label
+        label: "Manual method: enter PRE directly."
+      - type: TextBox
+        name: preManual
+        label: PRE (manual)
+        format: number
+        suffix: "between 0 and 1"

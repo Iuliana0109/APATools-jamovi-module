@@ -1,0 +1,27 @@
+---
+name:  precalc
+title: PRE Calculator
+jrs:   '1.1'
+
+items:
+    - name:  text
+      title: Summary
+      type:  Preformatted
+
+    - name:  result
+      title: PRE Result
+      type:  Table
+      rows:  1
+      columns:
+          - name:  method
+            title: Method
+            type:  text
+
+          - name:  pre
+            title: PRE
+            type:  number
+
+          - name:  details
+            title: Details
+            type:  text
+...

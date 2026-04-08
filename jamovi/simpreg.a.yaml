@@ -1,0 +1,125 @@
+---
+name:  simpreg
+title: Rédaction APA - régression simple
+menuGroup: APATools
+version: '1.0.0'
+jas: '1.2'
+
+options:
+    - name: data
+      type: Data
+
+    - name: predType
+      title: Type de prédicteur
+      type: List
+      options:
+        - title: Variable catégorielle (2 groupes)
+          name:  categorical
+        - title: Variable continue
+          name:  continuous
+      default: categorical
+
+    - name: predictor
+      title: Prédicteur / VI
+      type: String
+      default: "la condition"
+
+    - name: outcome
+      title: Variable dépendante
+      type: String
+      default: "la variable dépendante"
+
+    - name: p
+      title: p (texte)
+      type: String
+      default: ""
+
+    - name: group1
+      title: Nom groupe 1
+      type: String
+      default: "Groupe 1"
+
+    - name: group2
+      title: Nom groupe 2
+      type: String
+      default: "Groupe 2"
+
+    - name: m1
+      title: M groupe 1
+      type: Number
+      default: 0
+
+    - name: sd1
+      title: ET groupe 1
+      type: Number
+      default: 0
+
+    - name: m2
+      title: M groupe 2
+      type: Number
+      default: 0
+
+    - name: sd2
+      title: ET groupe 2
+      type: Number
+      default: 0
+
+    - name: tCat
+      title: t
+      type: Number
+      default: 0
+
+    - name: dfCat
+      title: ddl erreur
+      type: Number
+      default: 0
+
+    - name: b
+      title: b
+      type: Number
+      default: 0
+
+    - name: tCont
+      title: t
+      type: Number
+      default: 0
+
+    - name: dfCont
+      title: ddl erreur
+      type: Number
+      default: 0
+
+    - name: preMethod
+      title: Méthode PRE
+      type: List
+      options:
+        - title: Auto via F, N, PA, PC
+          name:  auto
+        - title: PRE manuel
+          name:  manual
+      default: auto
+
+    - name: preManual
+      title: PRE
+      type: Number
+      default: 0
+
+    - name: f
+      title: F
+      type: Number
+      default: 0
+
+    - name: n
+      title: N
+      type: Integer
+      default: 0
+
+    - name: pa
+      title: PA
+      type: Integer
+      default: 0
+
+    - name: pc
+      title: PC
+      type: Integer
+      default: 0

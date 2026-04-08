@@ -1,0 +1,57 @@
+---
+name:  precalc
+title: PRE Calculator
+menuGroup: APATools
+version: '1.0.0'
+jas: '1.2'
+
+options:
+    - name: data
+      type: Data
+
+    - name: method
+      title: Method
+      type: List
+      options:
+        - title: Auto via F, N, PA, PC
+          name:  auto
+        - title: From SCEc and SCEa
+          name:  sce
+        - title: Manual PRE
+          name:  manual
+      default: auto
+
+    - name: f
+      title: F
+      type: Number
+      default: 0
+
+    - name: n
+      title: N
+      type: Integer
+      default: 0
+
+    - name: pa
+      title: PA
+      type: Integer
+      default: 0
+
+    - name: pc
+      title: PC
+      type: Integer
+      default: 0
+
+    - name: scec
+      title: SCEc
+      type: Number
+      default: 0
+
+    - name: scea
+      title: SCEa
+      type: Number
+      default: 0
+
+    - name: preManual
+      title: PRE (manual)
+      type: Number
+      default: 0
